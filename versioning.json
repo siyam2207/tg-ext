@@ -1,0 +1,70 @@
+{
+  "sources": [
+    {
+      "id": "telegrambridge",
+      "name": "Telegram Bridge",
+      "version": "1.2.0",
+      "medium": "anime",
+      "website": "https://telegram.org",
+      "description": "Anime・Telegram Videos",
+      "capabilities": [
+        "browse",
+        "search",
+        "details",
+        "chapters",
+        "videos"
+      ],
+      "language": "all",
+      "contentRating": "mature",
+      "settingsSchema": [
+        {
+          "type": "text",
+          "key": "bridgeUrl",
+          "label": "Bridge URL",
+          "default": "http://127.0.0.1:8080",
+          "placeholder": "https://your-bridge.example.com"
+        },
+        {
+          "type": "text",
+          "key": "token",
+          "label": "Bridge token",
+          "secure": true
+        },
+        {
+          "type": "text",
+          "key": "channelName",
+          "label": "Channel name (shown as a Browse tab)",
+          "default": "Telegram Channel",
+          "placeholder": "Purple bh"
+        },
+        {
+          "type": "toggle",
+          "key": "thumbnails",
+          "label": "Show thumbnails (needs the latest bridge.py)",
+          "default": true
+        },
+        {
+          "type": "select",
+          "key": "ageRating",
+          "label": "Age rating for all titles",
+          "default": "16",
+          "options": [
+            {
+              "value": "0",
+              "label": "All ages"
+            },
+            {
+              "value": "16",
+              "label": "16+"
+            },
+            {
+              "value": "18",
+              "label": "18+"
+            }
+          ]
+        }
+      ],
+      "sha256": "50f54dd277277d0fdf6b8425464a6073c36c54514d8d678e4125280785ff6afb"
+    }
+  ]
+}
